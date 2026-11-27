@@ -6,4 +6,5 @@ aanbieden
 aanbinden
 aanblikken
 aandrijven
-aanduwwen 
+aanduwwen
+appel 
